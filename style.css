@@ -1,0 +1,150 @@
+/* RESET */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+
+  /* FUNDO XADREZ */
+  background: #fdf8f4;
+  background-size: 200px;
+
+  display: flex;
+  justify-content: center;
+  padding: 50px 0;
+}
+
+/* CARD PRINCIPAL */
+.card {
+  width: 95%;
+  max-width: 1000px;
+  background: #fdf8f4;
+  border-radius: 30px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+  overflow: hidden;
+  border: 2px solid #e6dcd2;
+}
+
+/* TOPO */
+.topo {
+  background: #b81111;
+  height: 160px;
+  border-bottom-left-radius: 100% 40px;
+  border-bottom-right-radius: 100% 40px;
+  position: relative;
+}
+
+/* FRUTAS */
+.frutas {
+  width: 280px;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -70px;
+}
+
+/* CONTEÚDO */
+.conteudo {
+  padding: 100px 40px 40px;
+  text-align: center;
+}
+
+/* TÍTULO */
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 42px;
+  color: #6b3b2a;
+  margin-bottom: 10px;
+}
+
+/* SUBTÍTULO */
+.subtitulo {
+  font-size: 16px;
+  color: #6b3b2a;
+  margin-bottom: 40px;
+}
+
+/* SEÇÕES */
+.secao {
+  margin-bottom: 30px;
+}
+
+.secao h2 {
+  color: #6b3b2a;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.secao p {
+  font-size: 15px;
+  color: #444;
+  line-height: 1.6;
+}
+
+/* OBSERVAÇÕES */
+.obs {
+  font-size: 13px;
+  color: #777;
+  margin-top: 5px;
+}
+
+/* BOTÃO */
+.botao {
+  display: block;
+  text-align: center;
+  background: linear-gradient(to right, #5a2d1f, #3d1c13);
+  color: white;
+  padding: 18px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 600;
+  margin-top: 30px;
+  font-size: 18px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.botao:hover {
+  transform: scale(1.03);
+}
+
+/* ========================= */
+/* NOVO BLOCO COM IMAGENS */
+/* ========================= */
+
+.bloco-produto {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  margin: 50px 0;
+}
+
+/* TEXTO LATERAL */
+.texto {
+  width: 50%;
+  text-align: left;
+}
+
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+
+  .conteudo {
+    padding: 80px 20px 30px;
+  }
+
+  h1 {
+    font-size: 32px;
+  }
+
+  .bloco-produto {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .texto, .imagem {
+    width: 100%;
+  }
+
+  .texto {
+    text-align: center;
+  }
+}
